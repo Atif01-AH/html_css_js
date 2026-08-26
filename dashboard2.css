@@ -1,0 +1,346 @@
+#container{
+    width: 1200px;
+    height: 775px;
+    font-family: arial;
+    display: flex;
+    background-color: #F1F3F4;
+}
+body{
+    margin: 0px;
+    background-color: #F1F3F4;
+}
+#dashboard{
+    width: 300px;
+    height: 775px;
+    border-right: 1px solid #4ECDC4;
+    box-shadow: 2px 0 5px #4ecdc550;
+    background-color: #FBFBFF;
+}
+#demouser{
+    border-bottom: 2px solid #4ECDC4;
+    width: 300px;
+    height: 80px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#du{
+    width: 50px;
+    height: 50px;
+    background-color: #0A2463;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+#p1{
+    margin-bottom: 4px;
+    margin-right: 20px;
+    font-weight: bold;
+}
+#p2{
+    margin-top: 0px;
+    margin-right: 20px;
+}
+#dsh{
+    padding-left: 17px;
+    padding-top: 6px;
+    font-size: 17px;
+}
+#a1{
+    text-decoration: none;
+    border: 1px solid #4ECDC480;
+    border-radius: 15px;
+    background-color: #F1F3F4;
+    width: 230px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 28px;
+    color: black;
+}
+#a1:hover{
+    border: 1px solid #4ecdc5;
+    box-shadow: -3px 0px 2px 0px rgba(78, 205, 196, 1);
+}
+.a2:hover{
+    border: 1px solid #4ecdc5;
+    box-shadow: -3px 0px 2px 0px rgba(78, 205, 196, 1);
+}
+#a3:hover{
+    border: 1px solid #4ecdc5;
+    box-shadow: -3px 0px 2px 0px rgba(78, 205, 196, 1);
+}
+#a3{
+    text-decoration: none;
+    color: black;
+    border-radius: 15px;
+    width: 200px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 28px;  
+    font-weight: lighter;
+    margin-left: 25px;
+}
+.a2{
+    text-decoration: none;
+    color: black;
+    border-radius: 15px;
+    width: 230px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 28px;  
+    font-weight: lighter;
+}
+#links{
+    width: 230px;
+    height: 250px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    margin-left: 25px;
+    gap: 15px;
+}
+#p3{
+    padding-left: 17px;
+    padding-top: 10px;
+    font-size: 17px;
+}
+
+#p6{
+    padding-left: 17px;
+    padding-top: 80px;
+    font-size: 17px;
+}
+#a4{
+    padding-left: 53px;
+    text-decoration: none;
+    color: black;
+}
+#webtech{
+    width: 1200px;
+    height: 70px;
+    background-color: #0A2463;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 35px;
+}
+#box1{
+    width: 1100px;
+    height: 630px;
+    border: 1px solid #4ECDC4;
+    margin-top: 40px;
+    margin-left: 35px;
+    background-color: #FBFBFF;
+    border-radius: 30px;
+    box-shadow: 0px -3px 3px 0px #4ECDC4;
+    position: relative;
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+#box{
+    width: 100%;
+    height: 775px;
+    background-color: #F1F3F4;
+
+}
+#profile{
+    font-size: 24px;
+    font-weight: bold;
+    padding-top: 5px;
+    padding-left: 55px;
+}
+#prsnl{
+    font-size: 19px;
+    font-weight: 600;
+    padding-top: 5px;
+    padding-left: 55px;
+}
+#row1{
+    width: 984px;
+    height: 80px;
+    margin-left: 55px;
+    margin-top: 5px;
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 20px;
+}
+.row1label{
+    font-size: 12px;
+    font-weight: 500;
+}
+.row1input{
+    width: 460px;
+    height: 50px;
+    margin-top: 7px;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 20px;
+    border: 1px solid #F1F3F4;
+    border-radius: 15px;
+    background-color: #F1F3F4;
+}
+.row1input1{
+    width: 440px;
+    height: 50px;
+    margin-top: 7px;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 20px;
+    border: 1px solid #F1F3F4;
+    border-radius: 15px;
+    background-color: #F1F3F4;
+}
+input[type= "Date"]{
+    padding-right: 20px;
+}
+input[type= "Date"]::-webkit-calendar-picker-indicator{
+    width: 20px;
+    height: 20px;
+}
+#row2{
+    width: 984px;
+    height: 80px;
+    margin-left: 55px;
+    margin-top: 5px;
+    display: flex;
+    gap: 20px;
+}
+.row2label{
+    font-size: 12px;
+    font-weight: 500;
+}
+.row2input{
+    width: 460px;
+    height: 50px;
+    margin-top: 7px;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 20px;
+    border: 1px solid #F1F3F4;
+    border-radius: 15px;
+    background-color: #F1F3F4;
+}
+#address{
+    font-size: 20px;
+    font-weight: 500;
+    padding-left: 55px;
+    padding-top: 10px;
+}
+.row3label{
+    font-size: 12px;
+    font-weight: 500;
+    padding-left: 55px;
+}
+#textarea{
+    width: 964px;
+    height: 80px;
+    margin-top: 7px;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 20px;
+    border: 1px solid #F1F3F4;
+    border-radius: 15px;
+    background-color: #F1F3F4;
+    margin-left: 55px;
+    font-family: arial;
+    padding-top: 15px;
+}
+#row4{
+    width: 984px;
+    height: 80px;
+    margin-left: 55px;
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+}
+.row4label{
+    font-size: 12px;
+    font-weight: 500;
+}
+.row4input{
+    width: 460px;
+    height: 50px;
+    margin-top: 7px;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 20px;
+    border: 1px solid #F1F3F4;
+    border-radius: 15px;
+    background-color: #F1F3F4;
+}
+#row5{
+    width: 984px;
+    height: 80px;
+    margin-left: 55px;
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+}
+.row5label{
+    font-size: 12px;
+    font-weight: 500;
+}
+.row5input{
+    width: 460px;
+    height: 50px;
+    margin-top: 7px;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 20px;
+    border: 1px solid #F1F3F4;
+    border-radius: 15px;
+    background-color: #F1F3F4;
+}
+#button{
+    width: 984px;
+    height: 56px;
+    margin-left: 55px;
+    display: flex;
+    justify-content: space-between;
+    /* gap: 15px; */
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+#btn1{
+    width: 185px;
+    height: 55px;
+    border: 1px solid #4ECDC4;
+    border-radius: 15px;
+    background-color: #F1F3F4;
+    font-size: 16px;
+    font-weight: bold;
+
+}
+#btn2{
+    width: 185px;
+    height: 55px;
+    border: 1px solid #4ECDC4;
+    border-radius: 15px;
+    background-color: #4ECDC4;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+#msgsuccess{
+    color: green;
+    font-weight: bold;
+    margin: 15px;
+}
+input{
+    outline: 0;
+}
+textarea{
+    outline: 0;
+}
+#gap{
+    display: flex;
+    gap: 15px;
+}

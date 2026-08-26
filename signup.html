@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+    <div id="container">
+        <div id="heading">
+            <h2 id="fnt">Create your account</h2>
+            <p id="txt">Sign up to access the practice dashboard.</p>
+        </div>
+        <form action="#" id="form">
+        <div id="row1">
+            <label for="Firstname" class="lbl1">
+                First name: <br>
+                <input type="text" placeholder="Enter First Name" class="inp1" id="firstname">
+            </label>
+            <label for="lastname" class="lbl1">
+                Last name: <br>
+                <input type="text" placeholder="Enter Last Name" class="inp1" id="lastname">
+            </label>
+        </div>
+        <div id="email">
+            <label for="Email" id="emlsize">
+                Email Address: <br>
+                <input type="email" placeholder="Enter your email address" required id="eml">
+            </label>
+        </div>
+        <div id="row2">
+            <label for="Password" class="lbl2">
+                Password: <br>
+                <div id="forpassdiv">
+                    <input type="password" placeholder="Enter your password" class="inp3" id="pass">
+                    <img src="eye-close.png" id="eyeclose" onclick="togglePassword()">
+                </div>
+            </label>
+            <label for="lastname" class="lbl2">
+                Confirm Password: <br>
+                <div>
+                    <input type="password" placeholder="Confirm your password" class="inp2" id="confirmpass">
+                </div>
+            </label>
+        </div>
+        <p id="txt2">Use at least 8 characters,with letter & number</p>
+        <input type="checkbox" id="lstinp">I agree to the Terms
+        <button id="btn">Create Account</button>
+        <p id="lstp">Already have account? <a href="Loginpage.html">Sign in</a></p>
+        </form>
+    </div>
+    <script src="signup.js"></script>
+</body>
+
+</html>

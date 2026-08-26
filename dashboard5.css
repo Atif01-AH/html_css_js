@@ -1,0 +1,220 @@
+#container{
+    width: 1200px;
+    height: 775px;
+    font-family: arial;
+    display: flex;
+    background-color: #F1F3F4;
+}
+body{
+    margin: 0px;
+    background-color: #F1F3F4;
+}
+#dashboard{
+    width: 300px;
+    height: 100%;
+    border-right: 1px solid #4ECDC4;
+    box-shadow: 2px 0 5px #4ecdc550;
+    background-color: #FBFBFF;
+}
+#demouser{
+    border-bottom: 2px solid #4ECDC4;
+    width: 300px;
+    height: 80px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#du{
+    width: 50px;
+    height: 50px;
+    background-color: #0A2463;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+#p1{
+    margin-bottom: 4px;
+    margin-right: 20px;
+    font-weight: bold;
+}
+#p2{
+    margin-top: 0px;
+    margin-right: 20px;
+}
+#dsh{
+    padding-left: 17px;
+    padding-top: 6px;
+    font-size: 17px;
+}
+#a1{
+    text-decoration: none;
+    border: 1px solid #4ECDC480;
+    border-radius: 15px;
+    background-color: #F1F3F4;
+    width: 230px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 28px;
+    color: black;
+}
+.a2{
+    text-decoration: none;
+    color: black;
+    border-radius: 15px;
+    width: 230px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 28px;  
+    font-weight: lighter;
+}
+#a1:hover{
+    border: 1px solid #4ecdc5;
+    box-shadow: -3px 0px 2px 0px rgba(78, 205, 196, 1);
+}
+.a2:hover{
+    border: 1px solid #4ecdc5;
+    box-shadow: -3px 0px 2px 0px rgba(78, 205, 196, 1);
+}
+#a3:hover{
+    border: 1px solid #4ecdc5;
+    box-shadow: -3px 0px 2px 0px rgba(78, 205, 196, 1);
+}
+#a3{
+    text-decoration: none;
+    color: black;
+    border-radius: 15px;
+    width: 200px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 28px;  
+    font-weight: lighter;
+    margin-left: 25px;
+    border: 1px solid #4ECDC480;
+}
+#links{
+    width: 230px;
+    height: 250px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    margin-left: 25px;
+    gap: 15px;
+}
+#p3{
+    padding-left: 17px;
+    padding-top: 10px;
+    font-size: 17px;
+}
+
+#p6{
+    padding-left: 17px;
+    padding-top: 80px;
+    font-size: 17px;
+}
+#a4{
+    padding-left: 53px;
+    text-decoration: none;
+    color: black;
+}
+#webtech{
+    width: 1200px;
+    height: 70px;
+    background-color: #0A2463;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 35px;
+}
+#box1{
+    width: 1100px;
+    height: 580px;
+    border: 1px solid #4ECDC4;
+    margin-top: 40px;
+    margin-left: 35px;
+    background-color: #FBFBFF;
+    border-radius: 30px;
+    box-shadow: 0px -3px 3px 0px #4ECDC4;
+}
+#box{
+    width: 100%;
+    height: 760px;
+    background-color: #F1F3F4;
+
+}
+#notif{
+    font-size: 20px;
+    font-weight: 700;
+    padding-left: 55px;
+    padding-top: 10px;
+}
+#np{
+    width: 300px;
+    height: 35px;
+    margin-left: 55px;
+    display: flex;
+}
+#notipre{
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+#row1{
+    width: 980px;
+    height: 85px;
+    margin-left: 55px;
+    border: 1px solid #4ECDC4;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+#row2{
+    width: 980px;
+    height: 100px;
+    margin-left: 55px;
+    border: 1px solid #4ECDC4;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+#row3{
+    width: 980px;
+    height: 85px;
+    margin-left: 55px;
+    border: 1px solid #4ECDC4;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+.row1p1{
+    font-size: 14px;
+    font-weight: 700;
+    padding-top: 5px;
+    padding-left: 20px;
+}
+.row1p2{
+    font-weight: 400;
+    font-size: 14px;
+    padding-left: 20px;
+}
+#row2p2{
+    max-width: 800px;
+}
+#lastpara{
+    padding-left: 55px;
+    font-weight: 600;
+}
+#lasttext{
+    font-weight: 400;
+    font-size: 14px;
+    padding-left: 55px;
+    max-width: 980px;
+}
+i{
+    color: #4ECDC4;
+    font-size: 18px;
+}

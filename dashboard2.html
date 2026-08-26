@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dashboard 2</title>
+    <link rel="stylesheet" href="dashboard2.css">
+</head>
+
+<body>
+    <div id="container">
+        <div id="dashboard">
+            <div id="demouser">
+                <div id="du">DU</div>
+                <div id="text">
+                    <p id="p1">Demo user</p>
+                    <p id="p2">demo@webtech.practice</p>
+                </div>
+            </div>
+            <p id="dsh">DASHBOARD</p>
+            <div id="links">
+                <a href="dashboard1.html" class="a2">Overview</a>
+                <a href="dashboard2.html" id="a1">Profile settings</a>
+                <a href="dashboard3.html" class="a2">Security</a>
+                <a href="dashboard4.html" class="a2">Notifications</a>
+            </div>
+            <p id="p3">QUICK ACTION</p><br>
+            <a href="dashboard5.html" id="a3">Help & Support</a><br><br>
+            <p id="p6">ACCOUNT</p><br>
+            <a href="Loginpage.html" id="a4">Sign out</a>
+        </div>
+        <form action="#" id="form">
+        <div id="box">
+            <div id="webtech">WebTech Practice Dashboard</div>
+            <div id="box1">
+                <p id="profile">Profile Settings</p>
+                <p id="prsnl">Personal Information</p>
+                <div id="row1">
+                    <label for="Full name" class="row1label">Full name <br>
+                        <input type="text" placeholder="Demo User" class="row1input" id="fullname">
+                    </label>
+                    <label for="date" class="row1label">Date of Birth <br>
+                        <input type="date"  class="row1input1" id="dob">
+                    </label>
+                </div>
+                <br><br>
+                <div id="row2">
+                    <label for="email" class="row2label">Email Address <br>
+                        <input type="email" placeholder="demo@gmail.com" class="row2input" id="email">
+                    </label>
+                    <label for="number" class="row2label">Phone Number<br>
+                        <input type="number" placeholder="+91 9876543210" class="row2input" id="phonenumber" maxlength="10">
+                    </label>
+                </div>
+                <p id="address">Address Information</p>
+                <label for="street" class="row3label" id="streetaddress ">Street Address <br>
+                    <textarea name="textarea" id="textarea" placeholder="Enter your complete address"></textarea>
+                </label><br><br>
+                <div id="row4">
+                    <label for="pincode" class="row4label">PIN Code <br>
+                        <input type="number" placeholder="12345" class="row4input" id="pincode" maxlength="6">
+                    </label>
+                    <label for="city" class="row4label">City<br>
+                        <input type="text" placeholder="Ranchi" class="row4input" id="city">
+                    </label>
+                </div><br>
+                <div id="row5">
+                    <label for="country" class="row5label">Country <br>
+                        <input type="country" placeholder="india" class="row5input" id="country">
+                    </label>
+                    <label for="Githubprofile" class="row5label">GitHub Profile<br>
+                        <input type="text" placeholder="https://github.com/username" class="row5input" id="github">
+                    </label>
+                </div>
+                <div id="button">
+                    <p id="msgsuccess"></p>
+                    <div id="gap">
+                    <button type="button" id="btn1">Cancel changes</button>
+                    <button type="submit" id="btn2">Save changes</button>
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+        </form>
+    </div>
+    
+    <script src="dashboard2.js"></script>
+    <script src="dashboardwebtech.js"></script>
+</body>
+
+</html>

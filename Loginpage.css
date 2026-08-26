@@ -1,0 +1,93 @@
+#container{
+    width: 500px;
+    height: 600px;
+    border: 2px #F1F3F4;
+    border-radius: 18px;
+    background-color: #FBFBFF;
+    box-shadow: 0px -6px 5px 0px  #4ECDC4;
+}
+body{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    font-family: arial;
+    background-color: #F1F3F4;
+}
+h2{
+    text-align: center;
+    padding-top: 50px;
+    margin-bottom: 8px;
+}
+#p1{
+    text-align: center;
+    margin-top: 0px;
+}
+#email{
+    margin-top: 50px;
+}
+
+#foremail{
+    width: 400px;
+    height: 35px;
+    border: 2px solid #4ECDC4;
+    border-radius: 12px;
+    /* border-color: #4ECDC4; */
+    margin-left: 42px;
+    padding-left: 15px;
+    background-color: #F1F3F4;
+    outline: none;
+    margin-top: 5px;
+}
+#pass{
+    width: 400px;
+    height: 35px;
+    border: 2px solid #4ECDC4;
+    border-radius: 12px;
+    /* border-color: #4ECDC4; */
+    margin-left: 42px;
+    padding-left: 15px;
+    background-color: #F1F3F4;
+    outline: none;
+    margin-top: 5px;
+}
+.label{
+    padding-left: 42px;
+}
+#password{
+    margin-top: 30px;
+}
+#p2{
+    padding-left: 42px;
+}
+#bx1{  
+    width: 415px;
+    height: 30px;
+    margin-left: 42px;
+    font-size: small;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#frgt{
+color: #4ECDC4;
+text-decoration: none;
+}
+#btn{
+    width: 415px;
+    height: 45px;
+    margin-left: 42px;
+    border-radius: 12px;
+    outline: none;
+    border: 1px #4ECDC4;
+    background-color: #4ECDC4;
+    color: white;
+    font-weight: bold;
+}
+#lstp{
+    padding-left: 45px;
+    padding-top: 10px;
+}
+a{
+    color: #4ECDC4;
+    text-decoration: none;
+}
